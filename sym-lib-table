@@ -1,0 +1,7 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "32.768kHz osci")(type "KiCad")(uri "${KIPRJMOD}/32.768kHz osci.kicad_sym")(options "")(descr ""))
+  (lib (name "ds1337s")(type "KiCad")(uri "C:/Users/Administrator/Downloads/ds1337s.kicad_sym")(options "")(descr ""))
+  (lib (name "ATMEGA328P-AU")(type "KiCad")(uri "C:/Users/Administrator/Downloads/ATMEGA328P-AU.kicad_sym")(options "")(descr ""))
+  (lib (name "16mHz osci")(type "KiCad")(uri "C:/Users/Administrator/Downloads/ABL-16.000MHZ-B2-T.kicad_sym")(options "")(descr ""))
+)
